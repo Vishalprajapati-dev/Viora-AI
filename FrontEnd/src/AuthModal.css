@@ -1,0 +1,38 @@
+.authOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.authModal {
+  background: #111;
+  padding: 24px;
+  width: 320px;
+  border-radius: 10px;
+}
+
+.authModal input {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  background: #222;
+  border: none;
+  color: #fff;
+}
+
+.authModal button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.authModal p {
+  margin-top: 10px;
+  text-align: center;
+  cursor: pointer;
+  opacity: .7;
+}

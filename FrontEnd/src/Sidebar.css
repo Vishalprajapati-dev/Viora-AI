@@ -1,0 +1,116 @@
+.sidebar{
+     background-color: #171717;
+     color: #b4b4b4; 
+    /* background-color: var(--panel); */
+  /* color: var(--text); */
+    height: 100vh;
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+
+.logo{
+    height: 25px;
+    width: 25px;
+    background-color: #fff;
+    border-radius: 50%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+    
+}
+
+.logo:hover{
+    transform: scale(1.2);
+}
+
+button{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 6px;
+    background-color: transparent;
+    border: solid 0.5px rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+}
+
+
+
+button:hover{
+    background-color: rgba(180, 180, 180, 0.2);
+}
+
+
+button span{
+   font-size: 20px;
+}
+
+.history{
+    margin: 10px;
+    padding: 10px;
+    height: 100%;
+}
+
+.history li {
+    list-style-type: none;
+    cursor: pointer;
+    padding: 2px 5px;
+    margin-bottom: 0.3rem;
+    font-size: 14px;
+    border: solid 10px transparent;
+    position: relative;
+}
+
+.history li:hover{
+    background-color: rgba(180, 180, 180, 0.2);
+    border-radius: 10px;
+
+}
+
+.sign-in{
+    margin: 10px;
+    padding: 10px;
+    font-size: 14px;
+    text-align: center;
+    border-top: solid 0.25px rgba(250, 250, 250, 0.5);
+}
+
+.Naam{
+ transition: transform 0.3s ease;
+  
+}
+.Naam:hover{
+    transform:scale(1.1);
+    cursor: pointer;
+    color: #fff;
+}
+
+
+ /* .sign-in:hover{
+    background-color: rgba(180, 180, 180, 0.1); 
+    border-radius: 10px; 
+ }  */
+
+.fa-trash-can {
+    opacity: 0;
+    position: absolute;
+    right: 0;
+}
+
+.history  li:hover .fa-trash-can{
+    color: #fff;
+    opacity: 1;
+}
+
+.fa-trash-can:hover{
+    color: #f87171 !important;
+}
+
+.highLighted{
+    background-color: rgba(180, 180, 180, 0.07);
+    border-radius: 10px;
+}
+

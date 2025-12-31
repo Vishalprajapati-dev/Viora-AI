@@ -1,0 +1,18 @@
+:root[data-theme="dark"] {
+  --bg: #0f0f0f;
+  --text: #ffffff;
+  --panel: #1b1b1b;
+}
+
+:root[data-theme="light"] {
+  --bg: #ffffff;
+  --text: #111111;
+  --panel: #f3f3f3;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg);
+  color: var(--text);
+}
